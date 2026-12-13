@@ -1,56 +1,60 @@
 # Simularea Conducerii Autonome a unui Autovehicul folosind Algoritmi Evolutivi
-Proiect realizat în cadrul disciplinei Inteligență Artificială, având ca scop explorarea și aplicarea algoritmilor evolutivi în dezvoltarea unor sisteme de conducere autonomă.
+
+Proiect realizat in cadrul disciplinei Inteligenta Artificiala, care isi propune sa exploreze utilizarea algoritmilor evolutivi pentru dezvoltarea si optimizarea unor sisteme de conducere autonoma.
 
 ## Scopul proiectului
-Proiectul urmărește utilizarea algoritmilor evolutivi pentru optimizarea comportamentului unui autovehicul în medii simulate, prin evaluarea și îmbunătățirea succesivă a soluțiilor candidate.
 
-## Funcționalitățile autovehiculului
+Scopul proiectului este de a implementa si testa algoritmi evolutivi in doua scenarii diferite de conducere autonoma. Prin intermediul acestora, vom urmari obtinerea unor comportamente cat mai eficiente ale autovehiculului, prin testarea si imbunatatirea succesiva a solutiilor generate.
 
-Autovehiculul din mediul simulat va dispune de un set de comenzi care permit controlul complet al deplasării și manevrelor acestuia. Printre actiunile disponibile se vor număra virajele la stânga și la dreapta, accelerarea, franarea si deplasarea în marsarier. De asemenea, se are în vedere implementarea unei funcții de claxon, care ar putea fi utilizată pentru avertizarea pietonilor in cazul în care acestia vor fi incluși în simulare. Disponibilitatea acestei ultime funcționalități va depinde de complexitatea implementării și de deciziile luate pe parcursul dezvoltarii proiectului.
+## Functionalitatile autovehiculului
+
+Autovehiculul din simulare va putea executa mai multe actiuni necesare deplasarii si realizarii manevrelor: viraje la stanga si la dreapta, accelerare, franare si mers inapoi.
+
+De asemenea, intentionam sa adaugam si o functie de claxon, care ar putea fi folosita pentru avertizarea pietonilor, in cazul in care acestia vor fi inclusi in simulare. Implementarea acestei functii va depinde de complexitatea proiectului si de deciziile luate pe parcursul dezvoltarii.
 
 ## Scenarii de simulare
 
-1. Parcare autonomă
-Implementarea unui algoritm evolutiv destinat optimizării procesului de parcare autonomă a unui autovehicul într-un mediu 2D.
+### 1. Parcare autonoma
+
+In primul scenariu, vom implementa un algoritm evolutiv care sa invete autovehiculul sa parcheze singur intr-un mediu 2D.
 
 Obiective:
-- Minimizarea numărului de manevre necesare efectuării parcării.
-- Evitarea coliziunilor cu obstacolele și cu alte autovehicule, cu posibilitatea includerii pietonilor în simulare, în funcție de complexitatea implementării. Prezența pietonilor este subiect de modificare (subject to change) pe parcursul dezvoltării proiectului.
-- Atingerea cu precizie a poziției finale de parcare, respectând orientarea necesară.
+- Minimizarea numarului de manevre necesare pentru realizarea parcarii.
+- Evitarea coliziunilor cu obstacolele si cu alte autovehicule.
+- Atingerea pozitiei finale de parcare cu o orientare corecta.
+- Adaptarea manevrelor in functie de spatiul disponibil si de pozitia obstacolelor.
 
+Exista si posibilitatea introducerii pietonilor in simulare, insa acest aspect va fi stabilit in functie de complexitatea implementarii.
 
-2. Conducere autonomă pe un circuit de curse
+### 2. Conducere autonoma pe un circuit de curse
 
-Implementarea unui algoritm evolutiv destinat optimizării conducerii autonome a unui autovehicul pe un circuit de tip Formula 1, caracterizat printr-o configurație variată a traseului, care include porțiuni drepte, curbe și intersecții.
+Al doilea scenariu presupune implementarea unui algoritm evolutiv care sa permita autovehiculului sa parcurga autonom un circuit de curse, inspirat de cele utilizate in Formula 1.
+
+Circuitul va contine mai multe tipuri de portiuni, precum drumuri drepte, curbe si intersectii, fiecare necesitand un comportament diferit din partea autovehiculului.
 
 Obiective:
+- Parcurgerea intregului circuit fara iesirea de pe pista.
+- Mentinerea tuturor celor patru roti in interiorul limitelor traseului.
+- Adaptarea directiei si a vitezei in functie de configuratia circuitului.
+- Gestionarea curbelor de 90 si 180 de grade.
+- Reglarea vitezei prin accelerare si franare, in functie de traseul urmat.
+- Mentinerea unei traiectorii corecte in timpul virajelor.
+- Navigarea prin intersectii de tip 3-way si 4-way si alegerea directiei corespunzatoare.
+- Minimizarea timpului necesar pentru parcurgerea circuitului.
+- Imbunatatirea continua a stilului de conducere pentru obtinerea unor rezultate cat mai bune.
 
-- Parcurgerea integrală a circuitului fără părăsirea suprafeței pistei.
+## Tehnologii utilizate
 
-- Menținerea permanentă a tuturor celor patru roți în interiorul limitelor traseului.
+- **Python** – limbajul de programare folosit pentru implementarea logicii aplicatiei si a algoritmilor evolutivi.
+- **Pygame** – biblioteca folosita pentru realizarea mediului grafic 2D si simularea deplasarii autovehiculului.
 
-- Adaptarea comportamentului de conducere la diferite configurații ale traseului (drumuri drepte, curbe de 90° și 180°, intersecții de tip 3-way și 4-way).
+## Mediul de simulare
 
-- Reglarea vitezei de deplasare prin utilizarea accelerației si franarii, în funcție de configurația traseului.
-- 
-- Mentinerea traiectoriei corespunzătoare in timpul efectuarii virajelor, fără depășirea limitelor pistei.
+Ambele scenarii vor fi realizate intr-un mediu 2D, cu perspectiva top-down (vedere de sus). Acesta va permite vizualizarea autovehiculului, a obstacolelor si a traseelor pe care acesta trebuie sa le parcurga.
 
-- Navigarea prin intersecții și alegerea corectă a direcției de deplasare în intersecțiile de tip 4-way.
+Mediul de simulare va fi folosit pentru testarea solutiilor generate de algoritmii evolutivi, compararea rezultatelor si imbunatatirea comportamentului autovehiculului de la o generatie la alta.
 
-- Minimizarea timpului necesar parcurgerii circuitului.
-
-- Optimizarea comportamentului de conducere pentru obținerea unor performanțe cât mai bune.
-
-Tehnologii utilizate
-- Python – limbajul de programare utilizat pentru implementarea logicii aplicației și a algoritmilor evolutivi.
-- Pygame – bibliotecă utilizată pentru dezvoltarea mediului grafic 2D și simularea comportamentului autovehiculului.
-
-Mediul de simulare
-Ambele scenarii sunt dezvoltate într-un mediu bidimensional, cu perspectivă top-down, care permite vizualizarea autovehiculului, a obstacolelor si a mediului în care acesta se deplasează.
-
-Mediul simulat reprezinta cadrul în care soluțiile sunt evaluate, comparate și îmbunătățite succesiv prin intermediul algoritmilor evolutivi.
-
-Instalare și rulare
+## Instalare si rulare
 
 Clonarea repository-ului:
 
@@ -59,12 +63,14 @@ git clone https://github.com/FilipAndrei2/ia-proiect.git
 cd ia-proiect
 ```
 
-Instalarea dependențelor:
+Instalarea dependintelor:
+
 ```bash
 pip install -r requirements.txt
 ```
 
-Pornirea aplicației:
+Pornirea aplicatiei:
+
 ```bash
 python main.py
 ```
